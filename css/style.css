@@ -583,6 +583,7 @@ nav.main-nav .caret { font-size: 0.65em; opacity: 0.8; }
    no hover. Reaproveitada pra #disciplinas, #treinamentos e
    #consultoria-de-gestao, cada uma com sua própria numeração 01..N. */
 #gestao-completa .eyebrow,
+#credenciamento .eyebrow,
 #disciplinas .eyebrow,
 #treinamentos .eyebrow,
 #consultoria-de-gestao .eyebrow,
